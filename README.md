@@ -29,3 +29,8 @@ The goal is an x and y position in meters. Use the robot's web app to pick a goo
 You will likely want to change the default collision radius. You can do this with argument `-r [RADIUS]`.
 
 Use `python robot_plan_path.py -h` to show usage.
+
+
+Video link: https://drive.google.com/drive/home?dmr=1&ec=wgc-drive-hero-goto
+
+
