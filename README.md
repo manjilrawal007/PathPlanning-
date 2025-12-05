@@ -1,3 +1,6 @@
+# Video Link: https://drive.google.com/file/d/1CVoikK_UvJ_AC0x5xsAiO7MFazIjUbnp/view?usp=sharing
+
+
 # Project 3: Path Planning - Python (F23)
 
 Template code for Project 3 (Path Planning) in Python.
@@ -31,6 +34,5 @@ You will likely want to change the default collision radius. You can do this wit
 Use `python robot_plan_path.py -h` to show usage.
 
 
-Video link: https://drive.google.com/drive/home?dmr=1&ec=wgc-drive-hero-goto
 
 
